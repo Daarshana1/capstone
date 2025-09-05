@@ -1,0 +1,16 @@
+I0905 20:31:49.688008    9748 load.go:31] Reloading schema and connectors...
+I0905 20:31:49.730913    9748 control.go:94] [/emulator/capstone-1 f51e] UpdateResources(): done
+Schema: sources: schema\schema.gql [1992B] 
+Connector "example": sources: example\mutations.gql [1243B] example\queries.gql [1801B] 
+I0905 20:31:49.769429    9748 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\siddi\\OneDrive\\Desktop\\capstone-1\\src\\dataconnect-generated"
+I0905 20:31:49.783183    9748 collector.go:107] schema extensions wrote into "C:\\Users\\siddi\\OneDrive\\Desktop\\capstone-1\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\input.gql [28173B] main\relation.gql [13742B] prelude.gql [73251B] main\query.gql [5099B] main\mutation.gql [13679B] main\implicit.gql [1261B] 
+I0905 20:31:49.785949    9748 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\siddi\\OneDrive\\Desktop\\capstone-1\\src\\dataconnect-generated"
+Generated sources: index.d.ts [8025B] esm\index.esm.js [3563B] esm\package.json [17B] index.cjs.js [4053B] package.json [637B] README.md [40804B] 
+I0905 20:31:49.787575    9748 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I0905 20:31:49.787575    9748 load.go:109] Finished reloading
+I0905 20:31:49.789713    9748 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:9399
+I0905 20:31:49.789713    9748 dev.go:102] Listening on address (HTTP + gRPC): [::1]:9399
+I0905 20:31:52.811960    9748 control.go:94] [/emulator/capstone-1 32f2] UpdateResources(): done
+Schema: sources: schema\schema.gql [1992B] 
+Connector "example": sources: example\mutations.gql [1243B] example\queries.gql [1801B] 
